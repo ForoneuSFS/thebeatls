@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>The Beatles — Неофициальный лендинг</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="#hero" aria-label="На главную">
+      <!-- свой SVG логотип можешь подменить -->
+      <span class="logo-mark">BEA</span><span class="logo-rest">TLES</span>
+    </a>
+
+    <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav-list">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav-links" id="nav-list">
+      <a href="#albums">Альбом</a>
+      <a href="#members">Участники</a>
+      <a href="#gallery">Галерея</a>
+      <a href="#history">История</a>
+      <a href="#concerts">Концерты</a>
+      <a href="#merch">Мерч</a>
+      <a class="btn outline" href="albums.html">Все альбомы</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section id="hero" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <h1>The Beatles</h1>
+        <p class="lead">Легендарная ливерпульская четвёрка. Музыка, изменившая мир — в новом постерном оформлении без копирования чужих сайтов.</p>
+        <div class="cta">
+          <a class="btn solid" href="#albums">Слушать выбранный альбом</a>
+          <a class="btn ghost" href="#gallery">Смотреть галерею</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <!-- Поставь свою картинку постера/маску -->
+        <img src="https://avatars.mds.yandex.net/get-mpic/4034372/2a00000192210777026e1783861ea76154a8/orig" alt="Постер The Beatles"/>
+        <div class="hero-stamp">Since 1960</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED ALBUM -->
+  <section id="albums" class="featured">
+    <div class="container">
+      <div class="section-head">
+        <h2>Выделенный альбом: <span class="accent">Abbey Road (1969)</span></h2>
+        <a class="link-more" href="albums.html">вся дискография →</a>
+      </div>
+
+      <div class="album-card">
+        <img class="cover" src="https://upload.wikimedia.org/wikipedia/ru/thumb/7/7f/The_Beatles_-_Abbey_Road.jpg/960px-The_Beatles_-_Abbey_Road.jpg" alt="Обложка Abbey Road"/>
+        <div class="album-info">
+          <h3>Abbey Road</h3>
+          <ul class="tracklist">
+            <li>Come Together</li>
+            <li>Something</li>
+            <li>Maxwell’s Silver Hammer</li>
+            <li>Oh! Darling</li>
+            <li>Here Comes the Sun</li>
+          </ul>
+          <div class="album-cta">
+            <a class="btn solid" href="#gallery">Клип «Something»</a>
+            <a class="btn outline" href="albums.html#abbey">Подробнее об альбоме</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEMBERS -->
+  <section id="members" class="members">
+    <div class="container">
+      <div class="section-head">
+        <h2>Участники</h2>
+      </div>
+      <div class="grid-4">
+        <article class="member">
+          <img src="https://i.pinimg.com/736x/d5/14/cb/d514cb82223da25847354662460952ac.jpg" alt="John Lennon"/>
+          <h3>John Lennon</h3>
+          <p>Вокал, гитара. Автор-исполнитель, культурный символ.</p>
+        </article>
+        <article class="member">
+          <img src="https://i.pinimg.com/736x/ba/fa/73/bafa7308b8173223a6959204230528a8.jpg" alt="Paul McCartney"/>
+          <h3>Paul McCartney</h3>
+          <p>Вокал, бас. Мелодист, композитор, мультиинструменталист.</p>
+        </article>
+        <article class="member">
+          <img src="https://avatars.mds.yandex.net/i?id=1097d078e172980a9a068f218dd3140f879edb7f-16452570-images-thumbs&n=13" alt="George Harrison"/>
+          <h3>George Harrison</h3>
+          <p>Соло-гитара. Экспериментатор, brought sitar to pop.</p>
+        </article>
+        <article class="member">
+          <img src="https://i.pinimg.com/originals/9b/f5/f9/9bf5f97453f3b6009d72e1704ca7900b.jpg" alt="Ringo Starr"/>
+          <h3>Ringo Starr</h3>
+          <p>Ударные. Фундатор groove, тёплый тембр.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="gallery">
+    <div class="container">
+      <div class="section-head">
+        <h2>Галерея</h2>
+      </div>
+      <div class="masonry">
+        <a class="tile" href="img/live1.jpg"><img src="https://avatars.mds.yandex.net/i?id=f491a0a3e4893fed9c240476dc22773e_l-5161154-images-thumbs&n=13" alt="Концерт"/></a>
+        <a class="tile tall" href="img/live2.jpg"><img src="https://i.pinimg.com/originals/c0/8f/8c/c08f8c7006577c969d22861e1ba48228.jpg" alt="Запись в студии"/></a>
+        <a class="tile" href="img/live3.jpg"><img src="https://i.ytimg.com/vi/GHWa5hykGZY/maxresdefault.jpg" alt="Закулисье"/></a>
+        <a class="tile wide" href="img/live4.jpg"><img src="https://i.pinimg.com/originals/8e/02/f7/8e02f7f09683fdb5e36fb745d5163cb7.jpg" alt="Сцена"/></a>
+      </div>
+
+      <div class="video-row">
+        <!-- вставь свой mp4/YouTube превью -->
+        <div class="video-card">
+          <div class="video-thumb">
+            <img src="https://avatars.mds.yandex.net/i?id=9e8a0abafc1278fa1ef7f804d5a7750bac096365-9226182-images-thumbs&n=13" alt="Видео Something"/>
+            <button class="play" data-video="https://www.youtube.com/watch?v=UelDrZ1aFeY" aria-label="Смотреть Something">▶</button>
+          </div>
+          <h5>Something (1969)</h5>
+        </div>
+
+        <div class="video-card">
+          <div class="video-thumb">
+            <img src="https://i.ytimg.com/vi/mXObbb2JzbA/maxresdefault.jpg" alt="Видео Come Together"/>
+            <button class="play" data-video="https://www.youtube.com/watch?v=45cYwDMibGo" aria-label="Смотреть Come Together">▶</button>
+          </div>
+          <h4>Come Together</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HISTORY -->
+  <section id="history" class="history">
+    <div class="container">
+      <div class="section-head">
+        <h2>История</h2>
+      </div>
+      <ol class="timeline">
+        <li><span>1960</span> Основание в Ливерпуле.</li>
+        <li><span>1963</span> Битломания, мировой успех.</li>
+        <li><span>1966</span> Завершение гастролей, студийный период.</li>
+        <li><span>1967</span> Sgt. Pepper’s — революция в поп-музыке.</li>
+        <li><span>1969</span> Abbey Road — культовый переход.</li>
+        <li><span>1970</span> Распад группы, сольные карьеры.</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- CONCERTS -->
+  <section id="concerts" class="concerts">
+    <div class="container">
+      <div class="section-head">
+        <h2>Легендарные концерты</h2>
+      </div>
+      <div class="cards-3">
+        <article class="card">
+          <h3>Shea Stadium (1965)</h3>
+          <p>Один из первых стадионных концертов в истории.</p>
+        </article>
+        <article class="card">
+          <h3>Royal Variety Show (1963)</h3>
+          <p>«Rattle your jewelry» — момент в историю.</p>
+        </article>
+        <article class="card">
+          <h3>Rooftop (1969)</h3>
+          <p>Импровизированный концерт на крыше Apple Corps.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- MERCH -->
+  <section id="merch" class="merch">
+    <div class="container merch-grid">
+      <div class="merch-text">
+        <h2>Мерч</h2>
+        <p>Плакаты, винил, футболки — в стилистике постеров 60-х.</p>
+        <a class="btn solid" href="merch.html">Перейти в раздел</a>
+      </div>
+      <div class="merch-cards">
+        <div class="mini-card">
+          <img src="https://cdn1.ozone.ru/s3/multimedia-h/6046080233.jpg" alt="Плакат Abbey Road"/>
+          <span>Плакат Abbey Road</span>
+        </div>
+        <div class="mini-card">
+          <img src="https://cdn0.youla.io/files/images/720_720_out/63/bf/63bfa4182857d10a5171b45e-1.jpg" alt="Винил"/>
+          <span>Коллекционный винил</span>
+        </div>
+        <div class="mini-card">
+          <img src="https://i.factcool.com/catalog/products/59/59636891_xl.jpg" alt="Футболка"/>
+          <span>Футболка Poster Type</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <p>© The Beatles Fan Landing. Все права защищены. Сайт учебный, некоммерческий.</p>
+    <div class="socials">
+      <a href="#" aria-label="YouTube">YouTube</a>
+      <a href="#" aria-label="Spotify">Spotify</a>
+      <a href="#" aria-label="Apple Music">Apple Music</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Простая модалка для видео -->
+<div class="modal" id="video-modal" aria-hidden="true" role="dialog" aria-label="Видео">
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-content">
+    <button class="modal-close" data-close aria-label="Закрыть">✕</button>
+    <iframe id="video-frame" src="" title="Beatles video" allowfullscreen loading="lazy"></iframe>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
